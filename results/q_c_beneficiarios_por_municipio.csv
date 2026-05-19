@@ -1,0 +1,647 @@
+cd_municipio,nm_municipio,qt_beneficiarios_ativos
+355030,São Paulo,9819893
+350950,Campinas,1033156
+351880,Guarulhos,1014915
+354870,São Bernardo do Campo,747585
+354780,Santo André,703793
+353440,Osasco,602913
+355220,Sorocaba,596797
+354990,São José dos Campos,579485
+354340,Ribeirão Preto,560864
+352590,Jundiaí,444853
+354850,Santos,377284
+353870,Piracicaba,364089
+352940,Mauá,331593
+351380,Diadema,307374
+350570,Barueri,294841
+354980,São José do Rio Preto,293172
+353060,Mogi das Cruzes,290441
+350160,Americana,263581
+351060,Carapicuíba,262336
+350600,Bauru,230873
+352690,Limeira,202414
+351300,Cotia,192089
+355240,Sumaré,191949
+355100,São Vicente,189214
+352050,Indaiatuba,188137
+352440,Jacareí,186909
+355250,Suzano,183598
+352310,Itaquaquecetuba,181837
+354890,São Carlos,179433
+354100,Praia Grande,178753
+355280,Taboão da Serra,173067
+351870,Guarujá,172635
+355410,Taubaté,168075
+350320,Araraquara,164756
+351907,Hortolândia,163036
+354880,São Caetano do Sul,161971
+351620,Franca,154175
+354580,Santa Bárbara d'Oeste,137206
+354390,Rio Claro,135355
+352250,Itapevi,134784
+354140,Presidente Prudente,128120
+351500,Embu das Artes,127678
+350410,Atibaia,119494
+352900,Marília,118307
+354730,Santana de Parnaíba,117481
+355620,Valinhos,113989
+350760,Bragança Paulista,106684
+352390,Itu,100998
+355170,Sertãozinho,99620
+350280,Araçatuba,98085
+355650,Várzea Paulista,95409
+353650,Paulínia,94004
+354330,Ribeirão Pires,92549
+353070,Mogi Guaçu,90821
+353800,Pindamonhangaba,87530
+355700,Votorantim,87503
+350330,Araras,86618
+354520,Salto,84407
+350920,Cajamar,82750
+351570,Ferraz de Vasconcelos,78030
+352500,Jandira,77578
+351350,Cubatão,77078
+351630,Francisco Morato,76819
+352340,Itatiba,73608
+351640,Franco da Rocha,73375
+350750,Botucatu,71878
+351110,Catanduva,71162
+352220,Itapecerica da Serra,70255
+355670,Vinhedo,68730
+350390,Arujá,65293
+350850,Caçapava,64372
+353980,Poá,63241
+350900,Caieiras,61679
+355400,Tatuí,60730
+350960,Campo Limpo Paulista,56359
+352400,Itupeva,56240
+352930,Matão,55617
+352710,Lins,53093
+355710,Votuporanga,52947
+353080,Mogi Mirim,49723
+350650,Birigui,48123
+350550,Barretos,47848
+351840,Guaratinguetá,47847
+350190,Amparo,47611
+352230,Itapetininga,47587
+352430,Jaboticabal,46886
+354910,São João da Boa Vista,46682
+351050,Caraguatatuba,45953
+353340,Nova Odessa,45849
+350610,Bebedouro,45035
+352670,Leme,44316
+352720,Lorena,44194
+352680,Lençóis Paulista,41485
+351280,Cosmópolis,40760
+352530,Jaú,40317
+353930,Pirassununga,40313
+355060,São Roque,39499
+352470,Jaguariúna,39339
+351340,Cruzeiro,37879
+352850,Mairiporã,36653
+350400,Assis,36589
+351040,Capivari,36038
+352260,Itapira,35912
+353180,Monte Mor,35541
+350450,Avaré,34886
+352730,Louveira,34551
+350700,Boituva,33909
+350840,Cabreúva,33104
+353430,Orlândia,31468
+352840,Mairinque,31438
+354070,Porto Ferreira,31359
+353390,Olímpia,30864
+353030,Mirassol,30423
+353470,Ourinhos,28947
+353130,Monte Alto,27964
+351550,Fernandópolis,27939
+353050,Mococa,26879
+354410,Rio Grande da Serra,26609
+350010,Adamantina,26504
+354060,Porto Feliz,26384
+355150,Serrana,26327
+350380,Artur Nogueira,25112
+354970,São José do Rio Pardo,25021
+355450,Tietê,24825
+351150,Cerquilho,24625
+354020,Pontal,24316
+352210,Itanhaém,24314
+351740,Guaíra,24275
+354400,Rio das Pedras,24173
+355070,São Sebastião,23555
+350635,Bertioga,23291
+355645,Vargem Grande Paulista,23273
+352240,Itapeva,23157
+354940,São Joaquim da Barra,22954
+355370,Taquaritinga,22421
+351310,Cravinhos,22202
+353710,Pedreira,21730
+352520,Jarinu,20959
+350170,Américo Brasiliense,20805
+352510,Jardinópolis,20773
+354530,Salto de Pirapora,20763
+351860,Guariba,20348
+351518,Espírito Santo do Pinhal,20309
+351970,Ibiúna,20229
+351510,Embu-Guaçu,20123
+352410,Ituverava,19667
+353670,Pederneiras,19618
+350210,Andradina,19103
+354680,Santa Isabel,18637
+350590,Batatais,18537
+353950,Pitangueiras,18199
+355480,Tremembé,18059
+353730,Penápolis,17889
+355010,São Manuel,17794
+351370,Descalvado,17688
+355540,Ubatuba,17680
+350560,Barrinha,17015
+353760,Peruíbe,16627
+354640,Santa Cruz do Rio Pardo,16585
+351960,Ibitinga,16122
+350290,Araçoiaba da Serra,16046
+355640,Vargem Grande do Sul,16015
+352480,Jales,15769
+350530,Barra Bonita,15442
+352140,Iracemápolis,15426
+355500,Tupã,15399
+353140,Monte Aprazível,15167
+354260,Registro,14965
+354630,Santa Cruz das Palmeiras,14842
+352270,Itápolis,14786
+354760,Santa Rosa de Viterbo,14436
+352010,Igarapava,14297
+353190,Morro Agudo,14091
+353350,Novo Horizonte,13713
+350070,Agudos,13696
+355040,São Pedro,13384
+351930,Ibaté,13198
+352570,José Bonifácio,13062
+350115,Alumínio,12911
+353110,Mongaguá,12616
+350860,Cachoeira Paulista,12286
+351240,Cordeirópolis,12207
+351820,Guararapes,12148
+355630,Valparaíso,12012
+350970,Campos do Jordão,11994
+354090,Pradópolis,11755
+350460,Bady Bassitt,11718
+353780,Piedade,11559
+351830,Guararema,11302
+354660,Santa Fé do Sul,11092
+354800,Santo Antônio de Posse,11068
+354160,Promissão,10963
+352100,Iperó,10918
+352000,Igaraçu do Tietê,10870
+354670,Santa Gertrudes,10804
+354000,Pompéia,10615
+355680,Viradouro,10406
+354150,Presidente Venceslau,10309
+354750,Santa Rita do Passa Quatro,10203
+353920,Pirapozinho,10196
+352040,Ilhabela,10043
+352640,Laranjal Paulista,9975
+354080,Potirendaba,9907
+352970,Miguelópolis,9899
+351170,Charqueada,9897
+351670,Garça,9807
+351750,Guapiaçu,9782
+355340,Tanabi,9772
+351200,Colina,9678
+350275,Araçariguama,9569
+351440,Dracena,9569
+352044,Ilha Solteira,9517
+350925,Cajati,9422
+350130,Álvares Machado,9420
+350780,Brodowski,9338
+353550,Paraguaçu Paulista,9273
+350710,Bom Jesus dos Perdões,9233
+353460,Osvaldo Cruz,9218
+350940,Cajuru,8907
+350250,Aparecida,8851
+352760,Luís Antônio,8737
+352800,Macatuba,8683
+351220,Conchal,8649
+350030,Aguaí,8648
+355160,Serra Negra,8620
+354130,Presidente Epitácio,8608
+351000,Cândido Mota,8400
+351515,Engenheiro Coelho,8304
+352130,Ipuã,8251
+354220,Rancharia,8079
+355430,Teodoro Sampaio,7743
+354170,Quatá,7623
+354240,Regente Feijó,7561
+350520,Bariri,7457
+352350,Itatinga,7434
+351080,Casa Branca,7413
+351905,Holambra,7410
+353860,Piracaia,7365
+353810,Pindorama,7346
+353300,Nova Granada,7318
+355210,Socorro,7258
+354560,Santa Adélia,7199
+353740,Pereira Barreto,7113
+355090,São Simão,6986
+355330,Tambaú,6787
+353010,Mirandópolis,6730
+353150,Monte Azul Paulista,6620
+353890,Pirajuí,6436
+351770,Guará,6419
+353290,Nova Europa,6359
+351410,Dois Córregos,6270
+351490,Elias Fausto,6172
+352320,Itararé,6116
+350790,Brotas,6115
+354515,Saltinho,5919
+355190,Severínia,5904
+350660,Biritiba-Mirim,5842
+353910,Pirapora do Bom Jesus,5820
+350220,Angatuba,5782
+354210,Rafard,5754
+354490,Sales Oliveira,5704
+351020,Capão Bonito,5545
+353940,Piratininga,5436
+353530,Palmital,5416
+353560,Paraibuna,5344
+351460,Dumont,5323
+352920,Martinópolis,5289
+353790,Pilar do Sul,5255
+354770,Santo Anastácio,5213
+353200,Morungaba,5212
+351120,Catiguá,5192
+351100,Castilho,5154
+353120,Monte Alegre do Sul,5111
+353880,Piraju,4945
+353500,Palestina,4915
+355730,Estiva Gerbi,4887
+353510,Palmares Paulista,4862
+350880,Cafelândia,4856
+352180,Itaí,4853
+351720,Guaiçara,4850
+355260,Tabapuã,4802
+353020,Mirante do Paranapanema,4758
+354690,Santa Lúcia,4706
+351790,Guaraci,4589
+350360,Areiópolis,4578
+351940,Ibirá,4577
+355600,Urupês,4571
+351030,Capela do Alto,4480
+354120,Presidente Bernardes,4478
+351400,Dobrada,4454
+353630,Patrocínio Paulista,4420
+352190,Itajobi,4389
+355610,Valentim Gentil,4342
+351130,Cedral,4257
+352600,Junqueirópolis,4239
+353420,Orindiúva,4229
+355635,Vargem,4225
+355270,Tabatinga,4204
+351690,General Salgado,4157
+354370,Rincão,4156
+352360,Itirapina,4119
+350050,Águas de Lindóia,4104
+350370,Ariranha,4077
+354650,Santa Ernestina,4051
+353240,Nazaré Paulista,4045
+352090,Ipaussu,4041
+350420,Auriflama,4040
+354600,Santa Branca,4013
+350670,Boa Esperança do Sul,3992
+351430,Dourado,3939
+353700,Pedregulho,3895
+355395,Tarumã,3808
+352620,Juquitiba,3747
+350580,Bastos,3705
+355440,Terra Roxa,3690
+355020,São Miguel Arcanjo,3679
+350270,Apiaí,3626
+355560,Uchoa,3618
+352880,Maracaí,3606
+350100,Altinópolis,3603
+353360,Nuporanga,3576
+354995,São Lourenço da Serra,3510
+353475,Ouroeste,3504
+350810,Buritama,3476
+355510,Tupi Paulista,3448
+353260,Nhandeara,3388
+352740,Lucélia,3369
+351910,Iacanga,3361
+351885,Guatapará,3323
+353850,Piquete,3315
+351160,Cesário Lange,3301
+353820,Pinhalzinho,3283
+354500,Salesópolis,3198
+350000,Município ignorado - SP,3195
+350680,Bocaina,3189
+351070,Cardoso,3134
+353570,Paraíso,3056
+350480,Bálsamo,3052
+353280,Nova Aliança,3009
+350300,Aramina,2995
+353660,Paulo de Faria,2991
+353900,Pirangi,2977
+355140,Serra Azul,2972
+352660,Lavrinhas,2962
+350870,Caconde,2947
+354430,Roseira,2939
+355720,Chavantes,2890
+354075,Potim,2883
+354420,Riolândia,2829
+353250,Neves Paulista,2810
+354290,Ribeirão Bonito,2796
+351290,Cosmorama,2739
+351450,Duartina,2731
+351700,Getulina,2643
+351980,Icém,2638
+352810,Macaubal,2637
+355360,Tapiratiba,2634
+351685,Gavião Peixoto,2633
+352460,Jacupiranga,2615
+350040,Águas da Prata,2592
+354805,Santo Antônio do Aracanguá,2587
+351190,Clementina,2553
+353620,Pariquera-Açu,2551
+354570,Santa Albertina,2550
+353960,Planalto,2487
+352110,Ipeúna,2418
+353580,Paranapanema,2403
+352550,Joanópolis,2400
+352020,Igaratá,2383
+352980,Mineiros do Tietê,2377
+355230,Sud Mennucci,2354
+351140,Cerqueira César,2324
+355660,Vera Cruz,2309
+355380,Taquarituba,2296
+352490,Jambeiro,2277
+350740,Borborema,2274
+354550,Sandovalina,2250
+355255,Suzanápolis,2236
+352380,Itobi,2223
+352950,Mendonça,2185
+353205,Motuca,2183
+350820,Buritizal,2183
+351320,Cristais Paulista,2178
+353410,Oriente,2177
+350060,Águas de São Pedro,2142
+352030,Iguape,2141
+352450,Jaci,2119
+350440,Avanhandava,2095
+355080,São Sebastião da Grama,2093
+352990,Miracatu,2073
+350930,Cajobi,2050
+351520,Estrela d'Oeste,2040
+353282,Nova Campina,2037
+351390,Divinolândia,2021
+352150,Irapuã,2009
+351600,Flórida Paulista,1989
+351210,Colômbia,1961
+350180,Américo de Campos,1959
+353320,Nova Independência,1922
+350630,Bernardino de Campos,1906
+352610,Juquiá,1891
+351230,Conchas,1887
+350080,Alfredo Marcondes,1856
+354425,Rosana,1839
+351560,Fernando Prestes,1836
+352560,João Ramalho,1825
+352420,Jaborandi,1823
+355000,São Luiz do Paraitinga,1818
+353610,Pardinho,1809
+353490,Pacaembu,1805
+354860,São Bento do Sapucaí,1804
+354200,Quintana,1793
+355050,São Pedro do Turvo,1792
+353325,Novais,1791
+354190,Queluz,1749
+355470,Torrinha,1737
+355130,Sebastianópolis do Sul,1733
+353600,Parapuã,1731
+355350,Tapiraí,1701
+351270,Corumbataí,1696
+352170,Itaberá,1671
+354540,Salto Grande,1665
+350690,Bofete,1634
+351360,Cunha,1633
+354950,São José da Bela Vista,1628
+355320,Taiúva,1626
+351990,Iepê,1626
+354810,Santo Antônio do Jardim,1613
+355290,Taciba,1612
+351492,Elisiário,1603
+354270,Restinga,1602
+350640,Bilac,1577
+355580,Urânia,1565
+352115,Ipiguá,1550
+355490,Três Fronteiras,1522
+355390,Tarabai,1515
+354460,Sabino,1513
+352330,Itariri,1508
+350620,Bento de Abreu,1486
+352290,Itapuí,1475
+353990,Poloni,1474
+353400,Onda Verde,1473
+355385,Taquarivaí,1468
+353090,Mombuca,1434
+354480,Sales,1419
+350490,Bananal,1415
+352700,Lindóia,1386
+355690,Vista Alegre do Alto,1375
+351250,Coroados,1368
+354250,Reginópolis,1364
+353220,Narandiba,1352
+351810,Guarantã,1328
+355535,Ubarana,1325
+350340,Arealva,1324
+353270,Nipoã,1324
+350200,Analândia,1310
+353160,Monte Castelo,1307
+351530,Estrela do Norte,1289
+350055,Águas de Santa Bárbara,1275
+351900,Herculândia,1268
+353520,Palmeira d'Oeste,1261
+352585,Jumirim,1255
+355495,Tuiuti,1250
+353770,Piacatu,1230
+350995,Canas,1211
+350990,Cananéia,1210
+351015,Canitar,1191
+350075,Alambari,1191
+354620,Santa Cruz da Conceição,1185
+352960,Meridiano,1182
+350090,Altair,1181
+354040,Populina,1177
+354700,Santa Maria da Serra,1149
+352370,Itirapuã,1139
+352060,Indiana,1134
+354105,Pratânia,1131
+354360,Rifaina,1122
+351540,Fartura,1112
+354380,Rinópolis,1105
+350240,Anhumas,1105
+351780,Guaraçaí,1103
+352860,Manduri,1084
+350730,Boracéia,1082
+351495,Embaúba,1077
+353540,Panorama,1071
+353286,Nova Castilho,1069
+351470,Echaporã,1065
+354820,Santo Antônio do Pinhal,1063
+354050,Porangaba,1063
+351920,Iacri,1057
+350770,Braúna,1021
+351480,Eldorado,1019
+350020,Adolfo,1016
+354840,Santópolis do Aguapeí,1011
+350430,Avaí,1007
+353330,Nova Luzitânia,1001
+354440,Rubiácea,999
+353680,Pedra Bela,993
+352160,Irapuru,986
+350310,Arandu,980
+351660,Gália,980
+354030,Pontes Gestal,978
+355310,Taiaçu,963
+355180,Sete Barras,963
+355110,Sarapuí,956
+352540,Jeriquara,947
+350800,Buri,943
+351925,Iaras,937
+353480,Ouro Verde,931
+352042,Ilha Comprida,926
+351950,Ibirarema,924
+353750,Pereiras,912
+351730,Guaimbê,903
+353830,Piquerobi,902
+353170,Monteiro Lobato,900
+352830,Magda,887
+352770,Luiziânia,886
+352885,Marapoama,880
+351535,Euclides da Cunha Paulista,868
+354510,Salmourão,848
+351680,Gastão Vidigal,828
+351010,Cândido Rodrigues,791
+353040,Mirassolândia,791
+355200,Silveiras,780
+350120,Álvares Florence,776
+354010,Pongaí,774
+354110,Presidente Alves,772
+354180,Queiroz,759
+352650,Lavínia,757
+354830,Santo Expedito,756
+354300,Ribeirão Branco,755
+351850,Guareí,754
+351590,Floreal,714
+350745,Borebi,700
+354025,Pontalinda,694
+354310,Ribeirão Corrente,684
+351890,Guzolândia,683
+352300,Itapura,682
+350910,Caiuá,681
+352070,Indiaporã,678
+350830,Cabrália Paulista,676
+352280,Itaporanga,665
+350260,Aparecida d'Oeste,664
+353640,Paulicéia,662
+351650,Gabriel Monteiro,660
+353210,Murutinga do Sul,656
+352580,Júlio Mesquita,654
+353720,Pedro de Toledo,648
+350510,Barbosa,648
+355365,Taquaral,645
+351512,Emilianópolis,634
+353230,Natividade da Serra,634
+354325,Ribeirão Grande,628
+354320,Ribeirão do Sul,624
+354930,São João do Pau d'Alho,623
+353970,Platina,611
+350110,Alto Alegre,601
+350230,Anhembi,599
+352820,Macedônia,587
+350890,Caiabu,577
+354790,Santo Antônio da Alegria,563
+354450,Rubinéia,561
+353590,Paranapuã,558
+350945,Campina do Monte Alegre,555
+353625,Parisi,548
+351519,Espírito Santo do Turvo,539
+353000,Mira Estrela,513
+350775,Brejo Alegre,500
+351710,Glicério,487
+352780,Lupércio,484
+354230,Redenção da Serra,483
+352080,Inúbia Paulista,477
+353370,Ocauçu,461
+350715,Bom Sucesso de Itararé,459
+353715,Pedrinhas Paulista,458
+353100,Monções,455
+355520,Turiúba,455
+354740,Santa Rita d'Oeste,454
+353310,Nova Guataporanga,445
+354165,Quadra,440
+353215,Nantes,437
+351760,Guapiara,432
+353690,Pedranópolis,424
+354710,Santa Mercedes,420
+352630,Lagoinha,416
+352890,Mariápolis,404
+350980,Campos Novos Paulista,395
+352965,Mesópolis,391
+352790,Lutécia,386
+355715,Zacarias,386
+352200,Itaju,383
+355475,Trabiju,367
+352725,Lourdes,367
+354900,São Francisco,361
+354920,São João das Duas Pontes,356
+355550,Ubirajara,352
+355120,Sarutaiá,347
+352870,Marabá Paulista,346
+355300,Taguaí,328
+350140,Álvaro de Carvalho,326
+351420,Dolcinópolis,326
+351090,Cássia dos Coqueiros,323
+354280,Ribeira,323
+351610,Florínia,320
+354925,São João de Iracema,314
+351800,Guarani d'Oeste,306
+355570,União Paulista,303
+354960,São José do Barreiro,288
+354323,Ribeirão dos Índios,288
+350350,Areias,287
+354350,Riversul,282
+353657,Paulistânia,282
+353450,Oscar Bressane,278
+354625,Santa Cruz da Esperança,278
+350395,Aspásia,276
+354610,Santa Clara d'Oeste,275
+350540,Barra do Turvo,272
+355695,Vitória Brasil,262
+352750,Lucianópolis,260
+350150,Alvinlândia,255
+355530,Turmalina,253
+351330,Cruzália,243
+352215,Itaóca,242
+350720,Borá,241
+354470,Sagres,233
+354765,Santa Salete,229
+351385,Dirce Reis,229
+352265,Itapirapuã Paulista,226
+353380,Óleo,221
+354720,Santana da Ponte Pensa,208
+350470,Balbinos,208
+353284,Nova Canaã Paulista,207
+351260,Coronel Macedo,201
+355590,Uru,191
+355460,Timburi,170
+352910,Marinópolis,155
+350335,Arco-Íris,154
+355465,Torre de Pedra,149
+351580,Flora Rica,148
+354085,Pracinha,135
+352120,Iporanga,127
+350315,Arapeí,115
+355420,Tejupá,105
+351565,Fernão,100
+350535,Barra do Chapéu,87
+350500,Barão de Antonina,53
