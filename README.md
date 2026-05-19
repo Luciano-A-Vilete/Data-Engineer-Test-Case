@@ -37,23 +37,23 @@ do estado de **São Paulo**, construído em **PySpark + Delta Lake** no
                     ANS (.zip)  ──upload──►  Volume  act_digital.bronze.raw
                                                   │
                                                   ▼
-   ┌─────────────────────── BRONZE ───────────────────────┐
+   ┌─────────────────────── BRONZE ────────────────────────┐
    │  act_digital.bronze.beneficiarios_sp   (Delta)        │
    │  22 colunas STRING + _ingested_at, _source_file       │
    │  Regra: "as-is", nenhuma transformação                │
    └───────────────────────────────────────────────────────┘
                                                   │
                                                   ▼
-   ┌─────────────────────── SILVER ───────────────────────┐
+   ┌─────────────────────── SILVER ────────────────────────┐
    │  act_digital.silver.beneficiarios_sp   (Delta)        │
    │  Tipado (DATE/BIGINT/STRING) · TRIM · snake_case      │
    │  Lossless · validado · sem mascaramento (sem PII)     │
    └───────────────────────────────────────────────────────┘
                                                   │
                                                   ▼
-   ┌─────────────────────────── GOLD ─────────────────────────────┐
+   ┌─────────────────────────── GOLD ──────────────────────────────┐
    │  fato_beneficiarios   (Delta, CLUSTER BY, OPTIMIZE, ANALYZE)  │
-   │        │                                                     │
+   │        │                                                      │
    │        ├──► top5_operadoras              (mart Q-a)           │
    │        ├──► faixa_etaria_ranking         (mart Q-b)           │
    │        └──► beneficiarios_por_municipio  (mart Q-c)           │
